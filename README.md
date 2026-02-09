@@ -1,7 +1,5 @@
 # EcoVision Monitor 🌊🤖
 
-![Project Banner Placeholder](images/banner.png)
-
 EcoVision Monitor is an advanced environmental monitoring system focused on river pollution detection. Using Artificial Intelligence (Google Gemini) and Computer Vision, the system analyzes real-time video feeds to identify solid waste, providing alerts and historical data to aid in environmental preservation.
 
 ## 🚀 Features
@@ -105,6 +103,18 @@ Detection module settings are found in `src/config.yaml`. The main options are:
 - **points**: List of [x, y] coordinates defining the Region of Interest (ROI) in the image. Only what is inside this polygon will be analyzed.
 - **time_sleep**: Time interval (in seconds) between each capture and analysis cycle.
 - **gemini_model**: Version of the Gemini model to be used (e.g., `gemini-2.5-flash`).
+
+#### 🛠️ Utility: Defining the ROI
+
+To help define the `points` for the mask, you can use the `pointPicker` utility:
+
+1. Capture a frame from your camera and save it as `test.png` inside the `pointPicker` folder.
+2. Run the script:
+   ```bash
+   python pointPicker/pointPicker.py
+   ```
+3. Click on the corners of the river area in the window that opens.
+4. The coordinates `[x, y]` will be printed in the terminal. Copy and paste them into your `src/config.yaml`.
 
 ### Backend (Server)
 
