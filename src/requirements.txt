@@ -1,0 +1,5 @@
+google-generativeai
+opencv-python
+selenium
+PyYAML
+numpy

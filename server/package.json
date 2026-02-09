@@ -1,0 +1,17 @@
+{
+  "name": "pollution-server",
+  "version": "1.0.0",
+  "description": "EcoVision Monitor: Real-time river pollution detection system using Google Gemini AI and Computer Vision",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.22.1",
+    "mongoose": "^8.3.2",
+    "socket.io": "^4.7.5"
+  }
+}

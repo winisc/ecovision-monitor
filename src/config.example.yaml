@@ -1,0 +1,18 @@
+url_pagina: https://seu-link-de-video
+url_webhook: http://localhost:3000/webhook
+output_dir: "../captures"
+mask_dir: "../masks"
+record_dir: "../record_ia"
+time_sleep: 300
+points:
+  - [300, 429]
+  - [359, 176]
+  - [394, 1]
+  - [542, 0]
+  - [698, 126]
+  - [698, 430]
+  - [505, 432]
+
+gemini_model: "gemini-2.5-flash"
+gemini_api_key: "SUA_API_KEY"
+log_file: "deteccoes_rio.json"
